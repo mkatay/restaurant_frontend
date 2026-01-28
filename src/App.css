@@ -1,0 +1,79 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+.home{
+    background-image: url(backgroundImage.jpg);
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+header, footer{
+    color:white;
+    background-color:rgba(121, 73, 2,0.8);
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+}
+.content{
+    flex:1;
+   
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.cards-holder{
+    display: flex;
+    flex-wrap: wrap;
+    gap:1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+header{
+    display: flex;
+    gap:50px;
+    justify-content: center;
+    align-items: center;
+}
+.icon{
+    cursor: pointer;
+}
+.card{
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    background-color:rgba(114, 84, 39, 0.8);
+    align-items: center;
+    border-radius: 10px;
+    padding: 5px;
+    cursor: pointer;
+}
+.card img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgba(121, 73, 2,0.8);
+}
+.input-holder{
+    align-self: flex-end;
+    background-color: white;
+    padding: 8px;
+
+}
+.input-holder button{
+    border: 0;
+}
+input{
+    border:none;
+}
+.no-result{
+    color:white;
+}
